@@ -1,6 +1,7 @@
 # CaReDiff
 
-**Causal Reaction Diffusion** — Submission for the [REACT 2026 Challenge](https://sites.google.com/view/react2026/home) (ACM MM 2026, MAFRG).
+**Causal Reaction Diffusion** — The 2-nd Winner of the [REACT 2026 Challenge](https://sites.google.com/view/react2026/home) (ACM MM 2026, MAFRG).
+### Publication: CaReDiff: Causal Coarse-to-Fine Diffusion for Generic and Personalised Facial Reaction Generation, ACM Multimedia 2026 (ACM MM 2026-REACT 2026), (https://doi.org/10.1145/3767308.3837715), Nov. 10-14, 2026.
 <img width="2975" height="1613" alt="react_challenge_figure" src="https://github.com/user-attachments/assets/4e19a774-257d-430a-a3b5-73f5c9fc3975" />
 
 Given speaker behaviour (audio, video, 3DMM coefficients, facial attributes), CaReDiff generates multiple appropriate listener facial reactions (25-d: 15 AUs + valence/arousal + 8 expressions) with an auxiliary EEG prediction head.
